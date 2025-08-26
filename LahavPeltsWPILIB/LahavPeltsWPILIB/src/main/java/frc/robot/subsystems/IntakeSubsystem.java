@@ -1,11 +1,14 @@
 package frc.robot.subsystems;
 
-public class IntakeSubsystem {
+import edu.wpi.first.wpilibj2.command.SubsystemBase;
+
+public class IntakeSubsystem extends SubsystemBase {
     
     private boolean isOpen = false;
 
     public IntakeSubsystem() {}
 
+    @Override
     public void periodic() {
         System.out.println("Intake: " + (isOpen ? "opened" : "closed"));
     }
